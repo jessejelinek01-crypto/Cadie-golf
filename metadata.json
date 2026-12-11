@@ -1,0 +1,6 @@
+{
+  "name": "CaddieLab",
+  "description": "Golf swing analyzer, Gemini AI live coach, club dispersion tracker, and smart-glasses HUD caddie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
